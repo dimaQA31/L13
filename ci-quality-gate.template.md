@@ -125,7 +125,7 @@ env:
 | Поле | Значення |
 | --- | --- |
 | Де виконано прогін | локальна машина / сервер у периметрі (Ollama `qwen2.5:7b`) |
-| Звіт (`reports/run-<…>.json` або `evals/gate_reference/report-release.json`) | reports/run-20261214T173716Z.json |
+| Звіт (`reports/run-<…>.json` або `evals/gate_reference/report-release.json`) | reports/release/run-20261214T173716Z.json |
 | `set_hash` / `prompt_version` / `judge_model` у звіті | 98ca5238d7c8 / base.v1 / `qwen2.5:7b` |
 
 ---
