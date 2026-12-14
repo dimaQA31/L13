@@ -47,7 +47,7 @@ jobs:
         run: docker compose run --rm eval --dry-run
 
       - name: Run eval gate (daily)
-        run: docker compose run --rm -e SET -e GATE -e PROFILE -e DEFECTS eval
+        run: docker compose run --rm -e SET=l03 -e GATE=daily -e PROFILE=clean eval
 
       - name: Upload eval report
         if: always()
