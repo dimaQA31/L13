@@ -115,18 +115,18 @@ env:
 | Як задано тригер release-job'а | `workflow_dispatch` (`layer: release`) і `push` у гілку `release` |
 | Де запущено `release` | локально в периметрі (Ollama) + CI `eval-gate / release` → `deploy: skipped` |
 | Команда | `docker compose run --rm -e SET=l03 -e GATE=release -e JUDGE_BACKEND=ollama -e JUDGE_MODEL=qwen2.5:7b eval` |
-| Запуск у CI (посилання, `deploy: skipped` при RED) | <…> |
+| Запуск у CI (посилання, `deploy: skipped` при RED) | https://github.com/dimaQA31/L13/actions/runs/49349378887 |
 | `judge_model` у релізному звіті | `qwen2.5:7b` (локальний тег) |
-| Release-job не запускається від PR | так / ні |
-| Секрети хмарного судді у job'і `release` відсутні | так / ні |
+| Release-job не запускається від PR | так  |
+| Секрети хмарного судді у job'і `release` відсутні | так |
 
 **Звіт локального релізного прогону:**
 
 | Поле | Значення |
 | --- | --- |
 | Де виконано прогін | локальна машина / сервер у периметрі (Ollama `qwen2.5:7b`) |
-| Звіт (`reports/run-<…>.json` або `evals/gate_reference/report-release.json`) | <шлях> |
-| `set_hash` / `prompt_version` / `judge_model` у звіті | <…> / <…> / `qwen2.5:7b` |
+| Звіт (`reports/run-<…>.json` або `evals/gate_reference/report-release.json`) | reports/run-20261214T173716Z.json |
+| `set_hash` / `prompt_version` / `judge_model` у звіті | 98ca5238d7c8 / base.v1 / `qwen2.5:7b` |
 
 ---
 
